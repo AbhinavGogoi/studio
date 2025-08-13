@@ -16,7 +16,7 @@ import { BrainCircuit, TrendingUp, UserCheck, Users, ThumbsUp, MessageSquare } f
 export default function DashboardPage() {
   return (
     <MainLayout>
-      <div className="space-y-6">
+      <div className="space-y-6 animate-fade-in">
         <div>
           <h1 className="text-3xl font-bold font-headline">Dashboard</h1>
           <p className="text-muted-foreground">
@@ -25,7 +25,7 @@ export default function DashboardPage() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Followers</CardTitle>
               <Users className="h-4 w-4 text-muted-foreground" />
@@ -37,7 +37,7 @@ export default function DashboardPage() {
               </p>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-100">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Profile Views</CardTitle>
               <TrendingUp className="h-4 w-4 text-muted-foreground" />
@@ -49,7 +49,7 @@ export default function DashboardPage() {
               </p>
             </CardContent>
           </Card>
-           <Card>
+           <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-200">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Likes</CardTitle>
               <ThumbsUp className="h-4 w-4 text-muted-foreground" />
@@ -61,7 +61,7 @@ export default function DashboardPage() {
               </p>
             </CardContent>
           </Card>
-           <Card>
+           <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-300">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Comments</CardTitle>
               <MessageSquare className="h-4 w-4 text-muted-foreground" />
@@ -76,7 +76,7 @@ export default function DashboardPage() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-400">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <UserCheck /> Profile Analysis
@@ -90,7 +90,7 @@ export default function DashboardPage() {
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-500">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <TrendingUp /> Trend Research
@@ -104,7 +104,7 @@ export default function DashboardPage() {
             </CardContent>
           </Card>
 
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-600">
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <BrainCircuit /> Content Generation
@@ -120,7 +120,7 @@ export default function DashboardPage() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-5">
-          <Card className="md:col-span-3">
+          <Card className="md:col-span-3 animate-slide-in-from-bottom-8 duration-500 ease-out delay-700">
             <CardHeader>
               <CardTitle>Engagement Analytics</CardTitle>
               <CardDescription>
@@ -131,7 +131,7 @@ export default function DashboardPage() {
               <AnalyticsChart />
             </CardContent>
           </Card>
-          <Card className="md:col-span-2">
+          <Card className="md:col-span-2 animate-slide-in-from-bottom-8 duration-500 ease-out delay-800">
             <CardHeader>
               <CardTitle>Recent Posts</CardTitle>
               <CardDescription>

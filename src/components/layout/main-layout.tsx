@@ -41,7 +41,7 @@ export function MainLayout({ children }: { children: React.ReactNode }) {
       <Sidebar>
         <SidebarHeader>
           <div className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
+            <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary animate-in zoom-in-50 duration-500">
               <Linkedin className="h-6 w-6 text-primary-foreground" />
             </div>
             <h1 className="text-xl font-semibold font-headline">LinkedAI</h1>
@@ -85,7 +85,7 @@ export function MainLayout({ children }: { children: React.ReactNode }) {
         </SidebarFooter>
       </Sidebar>
       <SidebarInset>
-        <header className="flex h-14 items-center justify-end border-b bg-background px-4 lg:px-6">
+        <header className="flex h-14 items-center justify-end border-b bg-background px-4 lg:px-6 animate-in fade-in slide-in-from-top-4 duration-500">
           <SidebarTrigger className="md:hidden absolute left-4" />
           <div className="flex items-center gap-4">
             <Button variant="ghost" size="icon" className="rounded-full">

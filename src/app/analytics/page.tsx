@@ -12,7 +12,7 @@ import { TrendingUp, Users, MessageSquare, ThumbsUp, Eye } from "lucide-react";
 export default function AnalyticsPage() {
   return (
     <MainLayout>
-      <div className="space-y-6">
+      <div className="space-y-6 animate-fade-in">
         <div>
           <h1 className="text-3xl font-bold font-headline">Analytics</h1>
           <p className="text-muted-foreground">
@@ -20,7 +20,7 @@ export default function AnalyticsPage() {
           </p>
         </div>
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Followers</CardTitle>
               <Users className="h-4 w-4 text-muted-foreground" />
@@ -32,7 +32,7 @@ export default function AnalyticsPage() {
               </p>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-100">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">
                 Profile Views
@@ -46,7 +46,7 @@ export default function AnalyticsPage() {
               </p>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-200">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Total Likes</CardTitle>
               <ThumbsUp className="h-4 w-4 text-muted-foreground" />
@@ -58,7 +58,7 @@ export default function AnalyticsPage() {
               </p>
             </CardContent>
           </Card>
-          <Card>
+          <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-300">
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">
                 Engagement Rate
@@ -73,7 +73,7 @@ export default function AnalyticsPage() {
             </CardContent>
           </Card>
         </div>
-        <Card>
+        <Card className="animate-slide-in-from-bottom-8 duration-500 ease-out delay-400">
           <CardHeader>
             <CardTitle>Engagement Over Time</CardTitle>
             <CardDescription>
