@@ -117,7 +117,7 @@ export function ContentGenerator() {
             </div>
           </div>
           {isLoading && (
-            <div className="flex items-center justify-center h-64 rounded-md border border-dashed">
+            <div className="flex items-center justify-center h-96 rounded-md border border-dashed">
               <div className="text-center">
                 <Loader2 className="mx-auto h-8 w-8 animate-spin text-primary" />
                 <p className="mt-2 text-muted-foreground">
@@ -134,7 +134,7 @@ export function ContentGenerator() {
                   <Copy className="h-4 w-4" />
                 </Button>
               </div>
-              <ScrollArea className="h-64 rounded-md border bg-secondary p-4">
+              <ScrollArea className="h-96 rounded-md border bg-secondary p-4">
                 <Textarea
                     readOnly
                     value={generatedContent.content}
@@ -144,7 +144,7 @@ export function ContentGenerator() {
             </div>
           )}
           {!isLoading && !generatedContent && (
-            <div className="flex items-center justify-center h-64 rounded-md border border-dashed">
+            <div className="flex items-center justify-center h-96 rounded-md border border-dashed">
               <p className="text-muted-foreground text-center">
                 Generated content will appear here. <br /> Click Generate to start.
               </p>
